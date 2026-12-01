@@ -3,6 +3,14 @@ function savePageLang(lang){ try { localStorage.setItem("portfolio_lang", lang);
 let pageLang = getPageLang();
 const pageI18n = {
   "en": {
+    "skip_link": "Skip to content",
+    "next_work": "See the initiatives I lead",
+    "next_contact": "Get in touch",
+    "about_doc_title": "About Ali Al-Hanabi | IT Leadership & Technology Strategy",
+    "work_doc_title": "Work | Ali Al-Hanabi, Digital Transformation & IT Governance",
+    "resume_doc_title": "Resume | Ali Hussain Al-Hanabi, IT Manager & Head of Technology",
+    "philosophy_doc_title": "Operating Philosophy | Ali Al-Hanabi on Clarity, Discipline & Practical Systems",
+    "contact_doc_title": "Contact Ali Al-Hanabi | Professional Inquiries & Collaboration",
     "resume_cert_list_h": "Professional Certifications",
     "resume_cert_1_meta": "Google Cloud · 2022–2025",
     "resume_cert_2_meta": "Google Cloud · 2023–2025",
@@ -190,7 +198,7 @@ const pageI18n = {
     "shareadd_source": "View ShareAdd on GitHub",
     "view_resume": "View Resume",
     "more_work": "Explore professional and independent work",
-    "about_resume": "View career history and English CV",
+    "about_resume": "View career history and CV",
     "home_label": "Ali Al-Hanabi home",
     "nav_label": "Primary navigation",
     "profile_label": "Professional profile",
@@ -235,6 +243,14 @@ const pageI18n = {
     "shareadd_image_open": "View the ShareAdd screenshot at full size (opens in a new tab)"
   },
   "ar": {
+    "skip_link": "تخطَّ إلى المحتوى",
+    "next_work": "استعرض المبادرات التي أقودها",
+    "next_contact": "تواصل معي",
+    "about_doc_title": "عن علي الحنابي | القيادة التقنية واستراتيجية التقنية",
+    "work_doc_title": "الأعمال | علي الحنابي، التحول الرقمي وحوكمة تقنية المعلومات",
+    "resume_doc_title": "السيرة | علي حسين الحنابي، مدير تقنية المعلومات ورئيس التقنية",
+    "philosophy_doc_title": "فلسفة العمل | علي الحنابي عن الوضوح والانضباط والأنظمة العملية",
+    "contact_doc_title": "تواصل مع علي الحنابي | الاستفسارات المهنية والتعاون",
     "resume_cert_list_h": "الشهادات المهنية",
     "resume_cert_1_meta": "Google Cloud · 2022–2025",
     "resume_cert_2_meta": "Google Cloud · 2023–2025",
@@ -422,7 +438,7 @@ const pageI18n = {
     "shareadd_source": "استعرض ShareAdd على GitHub",
     "view_resume": "استعرض السيرة",
     "more_work": "استعرض الخبرة المهنية والمبادرات المستقلة",
-    "about_resume": "استعرض المسار المهني والسيرة بالإنجليزية",
+    "about_resume": "استعرض المسار المهني والسيرة",
     "home_label": "الرئيسية | علي الحنابي",
     "nav_label": "التنقل الرئيسي",
     "profile_label": "الملف المهني",
@@ -476,6 +492,7 @@ function applyPageLang(){
   const btn = document.getElementById('langToggle'); if(btn) btn.textContent = pageLang === 'ar' ? 'English' : 'عربي';
   document.querySelectorAll('[data-i18n-aria-label]').forEach(el => el.setAttribute('aria-label', pt(el.dataset.i18nAriaLabel)));
   document.querySelectorAll('[data-i18n-alt]').forEach(el => el.setAttribute('alt', pt(el.dataset.i18nAlt)));
+  document.documentElement.classList.remove('i18n-pending');
   const titleEl = document.querySelector('title[data-i18n-title]'); if (titleEl) document.title = pt(titleEl.dataset.i18nTitle);
   const menu = document.getElementById('mobileNavToggle');
   if (menu) { const open = menu.getAttribute('aria-expanded') === 'true'; menu.setAttribute('aria-label', document.documentElement.lang === 'ar' ? (open ? 'إغلاق قائمة التنقل' : 'فتح قائمة التنقل') : (open ? 'Close navigation' : 'Open navigation')); }
@@ -491,7 +508,7 @@ document.addEventListener('click', event => {
   const anchor = event.target.closest('a[href^="#"]'); if(!anchor) return;
   const href = anchor.getAttribute('href');
   if(href === '#top'){ event.preventDefault(); window.scrollTo({top:0,left:0,behavior:'smooth'}); return; }
-  const target = document.querySelector(href); if(target){ event.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); }
+  const target = document.querySelector(href); if(target){ event.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); target.focus({preventScroll:true}); }
 });
 document.getElementById('langToggle')?.addEventListener('click', () => { pageLang = pageLang === 'ar' ? 'en' : 'ar'; savePageLang(pageLang); applyPageLang(); initPageReveal(); });
 document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());

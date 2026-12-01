@@ -7,6 +7,8 @@ const runtimeProfile = PROFILE;
 
 const i18n = {
   "en": {
+    "skip_link": "Skip to content",
+    "home_doc_title": "Ali Al-Hanabi | IT Manager & Head of Technology, Saudi Arabia",
     "hero_line_2": "Connecting strategy with execution.",
     "hero_statement": "IT leadership grounded in hands-on technical experience, enterprise operations, and cross-functional delivery.",
     "expertise_lead": "A management role built on years of hands-on engineering, from support desks and networks to enterprise systems and governance.",
@@ -66,6 +68,8 @@ const i18n = {
     "cap_service": "Service Management"
   },
   "ar": {
+    "skip_link": "تخطَّ إلى المحتوى",
+    "home_doc_title": "علي الحنابي | مدير تقنية المعلومات ورئيس التقنية، السعودية",
     "hero_line_2": "وربط الاستراتيجية بالتنفيذ.",
     "hero_statement": "قيادة لتقنية المعلومات ترتكز على خبرة تقنية عملية، وتشغيل مؤسسي، وتنفيذ مشترك بين الإدارات.",
     "expertise_lead": "دور إداري بُني على سنوات من العمل التقني المباشر، من الدعم الفني والشبكات إلى الأنظمة المؤسسية والحوكمة.",
@@ -159,6 +163,8 @@ function render(){
     photo.onerror = () => orb.classList.remove("has-photo");
   }
   document.getElementById("availability").textContent = text(runtimeProfile.availability, runtimeProfile.availabilityAr);
+  document.title = t("home_doc_title");
+  document.documentElement.classList.remove("i18n-pending");
   renderSocial(); renderMetrics(); renderStrengths(); renderProjects(); renderTimeline(); renderContacts();
 }
 
@@ -186,7 +192,7 @@ function renderContacts(){
     ["x", "@alihalhanabi", runtimeProfile.social.x],
     ["whatsapp", phoneDisplay, runtimeProfile.social.whatsapp]
   ];
-  document.getElementById("contactActions").innerHTML = contact.map(([key,value,href]) => `<a class="contact-link" href="${safeHref(href)}" target="_blank" rel="noopener" aria-label="${esc(t("social_" + key))}"><span class="contact-icon">${icons[key]}</span><b class="contact-value" dir="ltr">${esc(value)}</b><span class="contact-arrow">↗</span></a>`).join("");
+  document.getElementById("contactActions").innerHTML = contact.map(([key,value,href]) => `<a class="contact-link" href="${safeHref(href)}" target="_blank" rel="noopener"><span class="visually-hidden">${esc(t("social_" + key))}: </span><span class="contact-icon">${icons[key]}</span><b class="contact-value" dir="ltr">${esc(value)}</b><span class="contact-arrow" aria-hidden="true">↗</span></a>`).join("");
 }
 
 function initReveal(){
@@ -222,6 +228,7 @@ document.addEventListener("click", event => {
   if (!target) return;
   event.preventDefault();
   target.scrollIntoView({ behavior: "smooth", block: "start" });
+  target.focus({ preventScroll: true });
 });
 
 render(); initReveal();

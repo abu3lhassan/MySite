@@ -458,3 +458,60 @@ body.rtl .note-pager-label{letter-spacing:0}
 .note-pager-title{font-family:var(--display);font-weight:700;font-size:18px;line-height:1.35}
 body.rtl .note-pager-title{font-family:Tajawal,Inter,sans-serif;font-weight:800}
 @media (max-width:640px){.note-pager{grid-template-columns:1fr}.note-pager-next{grid-column:auto}}
+
+
+/* Accessibility, mobile and consistency pass */
+html{-webkit-tap-highlight-color:transparent;background:#05070d;color-scheme:dark}
+a,button{touch-action:manipulation}
+::selection{background:rgba(76,201,255,.3);color:#fff}
+.i18n-pending body{visibility:hidden}
+main:focus{outline:none}
+#main{scroll-margin-top:110px}
+.skip-link{position:fixed;inset-inline-start:16px;top:-80px;z-index:100;padding:12px 18px;border-radius:999px;background:#f5f8ff;color:#06090f;font-weight:700;text-decoration:none}
+.skip-link:focus{top:16px}
+.magnetic-btn:active,.ghost-btn:active,.cv-download-btn:active,.icon-btn:active{transform:scale(.98)}
+.footer a{display:inline-flex;align-items:center;min-height:44px}
+.footer{align-items:center}
+.icon-btn{width:44px;height:44px}
+.cv-download-btn{min-height:44px}
+.tag{font-size:12px}
+.shot-stack figcaption{font-size:12px}
+@media (hover:none){.magnetic-btn:hover{transform:none}.contact-link:hover{background:transparent;border-color:var(--hair)}.icon-btn:hover{background:transparent}}
+
+/* Contact rows: value sits next to its icon */
+.contact-value{justify-self:start;text-align:start}
+body.rtl .contact-link .contact-value{text-align:right}
+.contact-page-grid{align-items:start;gap:56px}
+.contact-page-grid .premium-block{border:0;background:none;padding:6px 0 0}
+.contact-page-grid .block-num{display:none}
+
+/* Philosophy and Notes: the same editorial rows as About, Work and Resume */
+.principle-grid,.notes-grid{grid-template-columns:1fr;gap:0}
+.principle-card,.note-card{display:grid;grid-template-columns:52px minmax(0,360px) minmax(0,1fr);gap:8px 32px;align-items:baseline;padding:40px 0;border:0;border-top:1px solid var(--hair);border-radius:0;background:none;overflow:visible}
+.principle-card h2,.note-card h2{margin:0;font-size:clamp(24px,2.3vw,30px)}
+.principle-card p,.note-card p{margin:0;max-width:62ch}
+.principle-card span,.note-card .block-num{display:block;min-width:0;height:auto;padding:0;border:0;font-size:12.5px;letter-spacing:.14em}
+.note-card .note-read{grid-column:3;justify-self:start}
+.note-card .note-read span{border:0}
+.manifesto{border:0;border-top:1px solid var(--hair);border-radius:0;background:none;padding:40px 0 24px;overflow:visible}
+.manifesto .section-kicker{font-size:12px;letter-spacing:.18em;color:var(--blue2)}
+body.rtl .manifesto .section-kicker{letter-spacing:0;font-size:14px}
+.manifesto-lines{display:block}
+.manifesto-lines span{border:0;border-bottom:1px solid var(--hair);border-radius:0;padding:16px 0;font-family:var(--display);font-size:clamp(20px,2vw,26px)}
+body.rtl .manifesto-lines span{font-family:Tajawal,Inter,sans-serif}
+.page-next{padding:16px 0 72px}
+@media (max-width:760px){
+  .principle-card,.note-card{grid-template-columns:1fr;gap:10px;padding:30px 0}
+  .note-card .note-read{grid-column:1}
+  .contact-page-grid{gap:32px}
+}
+
+/* 404 */
+.error-shell{min-height:72vh;width:min(1180px,calc(100% - 32px));margin:0 auto;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.error-code{margin:0 0 14px;color:var(--blue2);font-weight:700;letter-spacing:.18em;font-size:14px}
+.error-title{margin:0;font-family:var(--display);font-size:clamp(40px,5.4vw,74px);line-height:1.04;letter-spacing:-.035em;color:#f5f8ff}
+body.rtl .error-title{font-family:Tajawal,Inter,sans-serif;letter-spacing:0;line-height:1.3}
+.error-body{margin:24px 0 0;color:var(--muted);font-size:18px;line-height:1.7}
+.nav-shell{width:min(1180px,calc(100% - 32px));margin:0 auto}
+.nav-shell .signature-brand{margin:24px 0}
+.cv-download-note{color:var(--muted)}
