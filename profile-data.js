@@ -48,8 +48,8 @@ const PROFILE = {
     {
       "title": "Technology Leadership & Management",
       "titleAr": "القيادة والإدارة التقنية",
-      "text": "Lead the IT function within my scope: set priorities, coordinate teams and partners, and keep technology services aligned with organizational needs.",
-      "textAr": "قيادة وظيفة تقنية المعلومات ضمن نطاق مسؤوليتي: تحديد الأولويات، وتنسيق الفرق والشركاء، ومواءمة الخدمات التقنية مع احتياجات المؤسسة."
+      "text": "Lead the IT function at Gas Station Development Company (Orange): set priorities, coordinate teams and partners, and keep technology services aligned with organizational needs.",
+      "textAr": "قيادة وظيفة تقنية المعلومات في شركة تطوير محطات الوقود (أورنج): تحديد الأولويات، وتنسيق الفرق والشركاء، ومواءمة الخدمات التقنية مع احتياجات المؤسسة."
     },
     {
       "title": "IT Infrastructure & Service Operations",
