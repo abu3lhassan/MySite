@@ -81,10 +81,10 @@ const PROFILE = {
       "name": "Operations Automation & Integration",
       "tag": "Strategic program",
       "tagAr": "برنامج استراتيجي",
-      "summary": "Lead the technology side of a phased automation and integration program, turning operational priorities into requirements and coordinating partners through each phase.",
-      "summaryAr": "قيادة الجانب التقني لبرنامج مرحلي للأتمتة والتكامل، وتحويل أولويات التشغيل إلى متطلبات واضحة، وتنسيق الشركاء في كل مرحلة.",
-      "impact": "My role: planning, vendor coordination, technical evaluation, delivery oversight, and operational integration.",
-      "impactAr": "دوري: التخطيط وتنسيق الموردين والتقييم التقني والإشراف على التنفيذ والدمج التشغيلي.",
+      "summary": "Lead the technology side of a phased automation and integration program covering 100 stations, turning operational priorities into requirements and coordinating partners through each phase.",
+      "summaryAr": "قيادة الجانب التقني لبرنامج مرحلي للأتمتة والتكامل يشمل مئة محطة، وتحويل أولويات التشغيل إلى متطلبات واضحة، وتنسيق الشركاء في كل مرحلة.",
+      "impact": "My role: site surveys, contracts, field coordination, integration, and acceptance.",
+      "impactAr": "دوري: المسوح الميدانية والعقود والتنسيق الميداني والتكامل والاستلام.",
       "stack": [
         "Program leadership",
         "IT/OT",
@@ -107,10 +107,10 @@ const PROFILE = {
       "name": "Enterprise Business Applications",
       "tag": "Enterprise systems · ERP",
       "tagAr": "أنظمة مؤسسية · ERP",
-      "summary": "Administer and improve the ERP environment on Microsoft Dynamics 365 Business Central and related enterprise applications, keeping them controlled, supported, and aligned with business processes.",
-      "summaryAr": "إدارة بيئة ERP على Microsoft Dynamics 365 Business Central والتطبيقات المرتبطة بها وتحسينها، بما يحافظ على انضباطها ودعمها وتوافقها مع إجراءات العمل.",
-      "impact": "My role: system administration, permissions, operational support, process coordination, improvements, and vendor management.",
-      "impactAr": "دوري: إدارة النظام والصلاحيات والدعم التشغيلي وتنسيق الإجراءات والتحسينات وإدارة الموردين.",
+      "summary": "Led two ERP transitions to Microsoft Dynamics 365 Business Central (25 users, four functions) and continue to administer and improve it with related enterprise applications.",
+      "summaryAr": "قيادة انتقالين في نظام تخطيط الموارد إلى Microsoft Dynamics 365 Business Central (25 مستخدمًا، أربع وظائف)، ومواصلة إدارته وتحسينه مع التطبيقات المؤسسية المرتبطة به.",
+      "impact": "My role: vendor selection, budget, data migration oversight, UAT, and go-live; then administration, permissions, support, and improvements.",
+      "impactAr": "دوري: اختيار المورد والميزانية والإشراف على ترحيل البيانات واختبارات القبول والتشغيل الفعلي، ثم إدارة النظام والصلاحيات والدعم والتحسينات.",
       "stack": [
         "Dynamics 365 Business Central",
         "ERP administration",
@@ -131,8 +131,8 @@ const PROFILE = {
       "name": "Organizational Governance Initiatives",
       "tag": "Governance · Organizational design",
       "tagAr": "حوكمة · تصميم تنظيمي",
-      "summary": "Led and coordinated the development of governance frameworks, responsibility structures, and delegation of authority. The frameworks are approved, with implementation underway.",
-      "summaryAr": "قيادة وتنسيق إعداد أطر الحوكمة وهياكل المسؤوليات وتفويض الصلاحيات. اعتُمدت الأطر، والتطبيق جارٍ.",
+      "summary": "Led and coordinated the development of governance frameworks, responsibility structures, and delegation of authority. Policies and roles are implemented; RACI, DOA, and KPI reporting are approved.",
+      "summaryAr": "قيادة وتنسيق إعداد أطر الحوكمة وهياكل المسؤوليات وتفويض الصلاحيات. طُبّقت السياسات والأدوار، واعتُمدت مصفوفة RACI وتفويض الصلاحيات وتقارير مؤشرات الأداء.",
       "impact": "My role: structured information design, governance documentation, and stakeholder coordination.",
       "impactAr": "دوري: تصميم المعلومات المنظمة وتوثيق الحوكمة والتنسيق مع أصحاب المصلحة.",
       "stack": [
@@ -150,8 +150,8 @@ const PROFILE = {
         "RACI",
         "إدارة التغيير"
       ],
-      "status": "Approved · implementation underway",
-      "statusAr": "معتمدة · التطبيق جارٍ"
+      "status": "Policies implemented · RACI and DOA approved",
+      "statusAr": "السياسات مطبّقة · RACI وتفويض الصلاحيات معتمدة"
     },
     {
       "name": "Digital Workflow Solutions",
@@ -227,8 +227,8 @@ const PROFILE = {
       "year": "2021 — Present",
       "title": "IT Leadership & Management",
       "titleAr": "قيادة وإدارة تقنية المعلومات",
-      "text": "Established the IT department in 2021 and have led, managed, and developed the IT function since: first as System and Network Engineer, and as IT Manager | Head of Technology since January 2022.",
-      "textAr": "أسست إدارة تقنية المعلومات في 2021، وما زلت أقود وظيفتها وأديرها وأطورها منذ ذلك الحين: بدايةً بمسمى مهندس أنظمة وشبكات، ثم مدير تقنية المعلومات | رئيس التقنية منذ يناير 2022.",
+      "text": "Established the IT department in 2021 and have led it since: first as System and Network Engineer, and as IT Manager | Head of Technology since January 2022, leading three teams and the IT budgets.",
+      "textAr": "أسست إدارة تقنية المعلومات في 2021، وما زلت أقودها منذ ذلك الحين: بدايةً بمسمى مهندس أنظمة وشبكات، ثم مدير تقنية المعلومات | رئيس التقنية منذ يناير 2022، أقود ثلاثة فرق وميزانيات تقنية المعلومات.",
       "yearAr": "2021 — حتى الآن"
     },
     {

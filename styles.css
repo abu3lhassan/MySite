@@ -515,3 +515,20 @@ body.rtl .error-title{font-family:Tajawal,Inter,sans-serif;letter-spacing:0;line
 .nav-shell{width:min(1180px,calc(100% - 32px));margin:0 auto}
 .nav-shell .signature-brand{margin:24px 0}
 .cv-download-note{color:var(--muted)}
+
+/* Work: key programs at their real scale */
+.programs{padding:8px 0 40px}
+.program-table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.6}
+.program-table th,.program-table td{text-align:start;vertical-align:top;padding:16px 24px 16px 0;border-bottom:1px solid var(--hair)}
+body.rtl .program-table th,body.rtl .program-table td{padding:16px 0 16px 24px}
+.program-table thead th{color:var(--accent-muted);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border-bottom-color:var(--hair-strong)}
+body.rtl .program-table thead th{letter-spacing:0;font-size:14px}
+.program-table tbody th{font-weight:700;color:#f5f8ff;width:34%}
+.program-table td{color:#aab6c7}
+.program-table td:nth-child(2){color:var(--ink-soft);font-weight:600;width:26%;font-variant-numeric:tabular-nums}
+@media (max-width:760px){
+  .program-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .program-table tr{display:block;padding:16px 0;border-bottom:1px solid var(--hair)}
+  .program-table th,.program-table td,body.rtl .program-table th,body.rtl .program-table td{display:block;width:auto;padding:2px 0;border:0}
+}
+.status-chip{width:fit-content;max-width:100%}
