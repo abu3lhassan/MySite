@@ -99,31 +99,43 @@
     </section>
     <section class="section-shell independent" aria-labelledby="independentHeading">
       <div class="section-heading wide reveal"><p data-i18n="independent_kicker">Independent work</p><h2 id="independentHeading" data-i18n="independent_title">Independent products, built in my own time.</h2><p class="section-lead" data-i18n="independent_lead">Personal projects that keep my technical judgment current: product thinking, information design, and hands-on execution.</p></div>
-      <div class="product-list">
-        <article class="product reveal">
-          <div class="product-copy">
-            <span class="tag" data-i18n="sa_tag">Independent product · Android</span>
-            <h3>ShareAdd</h3>
-            <p data-i18n="sa_p">An Android app for saving, organizing, and sharing places, addresses, and event invitations, with a fully bilingual Arabic and English interface.</p>
-            <p class="initiative-role" data-i18n="case_shareadd_role">My contribution: product design, development, bilingual interface review, testing, and iterative refinement.</p>
-            <ul class="chip-list"><li>Kotlin</li><li>Jetpack Compose</li><li data-i18n="sa_bilingual">Arabic / English</li><li data-i18n="sa_backup">Backup &amp; restore</li></ul>
-            <a class="text-link" href="https://github.com/abu3lhassan/ShareAdd" target="_blank" rel="noopener"><span data-i18n="shareadd_source">View ShareAdd on GitHub</span></a>
+      <div class="project-tile-grid">
+        <a class="project-tile reveal" id="shareadd" href="/work-shareadd" aria-labelledby="shareadd-title">
+          <div class="project-tile-preview" aria-hidden="true"><img src="/assets/shareadd-overview.webp" width="480" height="791" alt="" loading="lazy" decoding="async"><img src="/assets/shareadd-add-address-form.webp" width="480" height="791" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-tile-copy">
+            <p class="tag" data-i18n="sa_tag">Independent product · Android</p>
+            <h3 id="shareadd-title"><bdi lang="en" dir="ltr">ShareAdd</bdi></h3>
+            <p class="project-tile-summary" data-i18n="shareadd_project_summary">Save and share places, addresses, and invitations.</p>
+            <span class="project-tile-action" data-i18n="product_view">View project</span>
           </div>
-          <div class="product-visual shareadd-visual">
-            <figure class="shot shot-primary"><div class="phone"><img src="assets/shareadd-overview.webp" width="480" height="791" loading="lazy" decoding="async" alt="ShareAdd home screen with the app title, quick search, an Add location button, and a statistics summary." data-i18n-alt="sa_alt_overview"></div><figcaption data-i18n="sa_cap_overview">Home overview</figcaption></figure>
-            <div class="shot-stack"><figure class="shot"><div class="phone"><img src="assets/shareadd-add-address-form.webp" width="480" height="791" loading="lazy" decoding="async" alt="ShareAdd Add New Address form with empty fields for the name, short address, Google Maps link, description, and notes." data-i18n-alt="sa_alt_add"></div><figcaption data-i18n="sa_cap_add">Add address</figcaption></figure><figure class="shot"><div class="phone"><img src="assets/shareadd-navigation.webp" width="480" height="791" loading="lazy" decoding="async" alt="ShareAdd navigation menu listing saved places, events and invitations, categories, backup, and app lock." data-i18n-alt="sa_alt_menu"></div><figcaption data-i18n="sa_cap_menu">Navigation</figcaption></figure></div>
+        </a>
+        <a class="project-tile reveal" id="ali-os" href="/work-ali-os" aria-labelledby="ali-os-title">
+          <div class="project-tile-preview" aria-hidden="true"><div class="product-preview-capabilities"><span data-i18n="alios_t1">Information architecture</span><span data-i18n="alios_t2">Workflow design</span><span data-i18n="alios_t3">Data safety</span></div></div>
+          <div class="project-tile-copy">
+            <p class="tag" data-i18n="alios_tag">Independent product · Web platform</p>
+            <h3 id="ali-os-title"><bdi lang="en" dir="ltr">Ali OS</bdi></h3>
+            <p class="project-tile-summary" data-i18n="ali_os_project_summary">Organize tasks, projects, and planning in one personal workspace.</p>
+            <span class="project-tile-action" data-i18n="product_view">View project</span>
           </div>
-        </article>
-        <article class="product reveal">
-          <div class="product-copy">
-            <span class="tag" data-i18n="alios_tag">Independent product · Web platform</span>
-            <h3>Ali OS</h3>
-            <p data-i18n="case_alios_p">A mobile-first, Arabic-first personal operations platform that brings tasks, projects, planning, and personal administration into one structured system, built as a progressive web app.</p>
-            <p class="initiative-role" data-i18n="case_alios_role">My contribution: product ownership, requirements, information and workflow design, implementation direction, and iterative improvement.</p>
-            <ul class="chip-list"><li>Cloudflare Workers</li><li>D1</li><li>R2</li><li data-i18n="alios_webapp">Progressive web app</li></ul>
+        </a>
+        <a class="project-tile reveal" id="queue" href="/work-queue" aria-labelledby="queue-title">
+          <div class="project-tile-preview" aria-hidden="true"><img src="/assets/queue-customer-ticket.webp" width="408" height="882" alt="" loading="lazy" decoding="async"><img src="/assets/queue-waiting-display.webp" width="850" height="478" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-tile-copy">
+            <p class="tag" data-i18n="queue_tag">Independent product · Web app</p>
+            <h3 id="queue-title"><bdi lang="en" dir="ltr">Hanabiz Queue</bdi></h3>
+            <p class="project-tile-summary" data-i18n="queue_project_summary">Manage the customer journey from a mobile ticket to the counter call.</p>
+            <span class="project-tile-action" data-i18n="product_view">View project</span>
           </div>
-          <div class="product-visual"><dl class="capability-list"><div><dt data-i18n="alios_t1">Information architecture</dt><dd data-i18n="alios_d1">Many personal domains organized into one model behind a five-section navigation.</dd></div><div><dt data-i18n="alios_t2">Workflow design</dt><dd data-i18n="alios_d2">Tasks linked to projects, with statuses, priorities, dates, a daily view, and quick access.</dd></div><div><dt data-i18n="alios_t3">Data safety</dt><dd data-i18n="alios_d3">Versioned backups with checksums, dry-run restore previews, and automatic pre-restore snapshots.</dd></div><div><dt data-i18n="alios_t4">Engineering</dt><dd data-i18n="alios_d4">Modular Worker services, additive database migrations, and automated API tests, released in versioned iterations.</dd></div></dl></div>
-        </article>
+        </a>
+        <a class="project-tile reveal" id="fcc" href="/work-fcc" aria-labelledby="fcc-title">
+          <div class="project-tile-preview" aria-hidden="true"><img src="/assets/fcc-forecast.webp" width="762" height="292" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-tile-copy">
+            <p class="tag" data-i18n="fcc_tag">Independent product · In development</p>
+            <h3 id="fcc-title"><bdi lang="en" dir="ltr">Fuel Intelligence Command Center</bdi></h3>
+            <p class="project-tile-summary" data-i18n="fcc_project_summary">Use sales forecasts and inventory risk to plan fuel replenishment.</p>
+            <span class="project-tile-action" data-i18n="product_view">View project</span>
+          </div>
+        </a>
       </div>
       <p class="page-cta reveal"><a class="ghost-btn" href="/resume"><span data-i18n="view_resume">View Resume</span></a></p>
     </section>

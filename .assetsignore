@@ -11,6 +11,10 @@
 !/index.html
 !/about.html
 !/work.html
+!/work-shareadd.html
+!/work-ali-os.html
+!/work-queue.html
+!/work-fcc.html
 !/philosophy.html
 !/resume.html
 !/notes.html
@@ -54,3 +58,9 @@
 !/assets/shareadd-overview.webp
 !/assets/shareadd-add-address-form.webp
 !/assets/shareadd-navigation.webp
+
+# Independent product screenshots with example or simulated data.
+!/assets/queue-customer-ticket.webp
+!/assets/queue-waiting-display.webp
+!/assets/fcc-forecast.webp
+!/assets/fcc-inventory-risk.webp
