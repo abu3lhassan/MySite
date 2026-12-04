@@ -28,7 +28,8 @@ body.rtl .project-card p,body.rtl .impact-copy p,body.rtl .contact-card p,body.r
   .site-header{grid-template-columns:auto 44px auto;gap:10px;align-items:center}
   .mobile-nav-toggle{display:flex}
   .site-header .nav{display:none;position:absolute;top:calc(100% + 10px);left:16px;right:16px;z-index:50;padding:12px;border:1px solid rgba(255,255,255,.12);border-radius:24px;background:linear-gradient(160deg,rgba(7,17,31,.98),rgba(9,29,53,.96));box-shadow:0 26px 80px rgba(0,0,0,.48);backdrop-filter:blur(18px);flex-direction:column;gap:6px}
-  .site-header .nav.nav-open{display:flex}
+  .site-header .nav.nav-open{display:flex;max-block-size:calc(100vh - 110px);max-block-size:calc(100dvh - 110px);overflow-y:auto;overscroll-behavior:contain}
+  .site-header .nav.nav-open a{flex-shrink:0}
   .site-header .nav a{display:flex;align-items:center;justify-content:space-between;width:100%;padding:14px 16px;border-radius:16px;background:rgba(255,255,255,.035);font-size:15px;color:#eaf4ff}
   .site-header .nav a:hover,.site-header .nav a[aria-current="page"]{background:rgba(29,140,255,.18);color:#fff}
   .header-actions .magnetic-btn.small{display:none}
@@ -426,7 +427,7 @@ body.rtl .career-item h3{font-family:Tajawal,Inter,sans-serif;font-weight:800;le
 .training-list li{color:var(--muted)}
 
 /* Progressive enhancement: without JavaScript, show the primary navigation below the header on narrow screens. */
-html:not(.js) .lang-toggle{display:none}
+html:not(.language-ready) .lang-toggle{display:none}
 @media (max-width:920px){
   html:not(.js) .mobile-nav-toggle{display:none}
   html:not(.js) .site-header{grid-template-columns:1fr auto;flex-wrap:wrap}
@@ -464,7 +465,6 @@ body.rtl .note-pager-title{font-family:Tajawal,Inter,sans-serif;font-weight:800}
 html{-webkit-tap-highlight-color:transparent;background:#05070d;color-scheme:dark}
 a,button{touch-action:manipulation}
 ::selection{background:rgba(76,201,255,.3);color:#fff}
-.i18n-pending body{visibility:hidden}
 main:focus{outline:none}
 #main{scroll-margin-top:110px}
 .skip-link{position:fixed;inset-inline-start:16px;top:-80px;z-index:100;padding:12px 18px;border-radius:999px;background:#f5f8ff;color:#06090f;font-weight:700;text-decoration:none}

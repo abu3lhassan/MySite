@@ -3,7 +3,6 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <script>(function(d){d.classList.add('js');if('IntersectionObserver' in window){d.classList.add('js-reveal');setTimeout(function(){if(!d.classList.contains('reveal-ready'))d.classList.remove('js-reveal');},4000);}try{if(localStorage.getItem('portfolio_lang')==='ar'){d.lang='ar';d.dir='rtl';d.classList.add('i18n-pending');setTimeout(function(){d.classList.remove('i18n-pending');},3000);}}catch(e){}})(document.documentElement);</script>
   <title data-i18n-title="contact_doc_title">Contact Ali Al-Hanabi | Professional Inquiries &amp; Collaboration</title>
   <meta name="description" content="Contact Ali Al-Hanabi for professional inquiries and collaboration on technology leadership, digital transformation, and IT governance." />
   <meta name="keywords" content="Ali Al-Hanabi, Ali Hussain Al-Hanabi, Ali Alhanabi, علي الحنابي, علي حسين الحنابي, IT Manager, Head of Technology, IT Leadership, Technology Strategy, Digital Transformation, IT Operations, IT Governance, Cybersecurity, Enterprise Infrastructure, ERP, Saudi Arabia, Eastern Province" />
@@ -48,7 +47,7 @@
   <div class="noise"></div>
   <div class="cursor-glow" id="cursorGlow"></div>
 
-  <header class="site-header" id="top">
+  <header class="site-header" id="top" tabindex="-1">
     <a class="brand signature-brand" href="/" aria-label="Ali Al-Hanabi home" data-i18n-aria-label="home_label">
       <img class="signature-monogram" src="assets/signature-executive-monogram.svg" width="40" height="40" alt="" aria-hidden="true"><img class="signature-wordmark" src="assets/signature-executive-wordmark.svg" width="148" height="23" alt="Ali Al-Hanabi"><span class="brand-context" data-i18n="brand_descriptor">IT Leadership</span>
     </a>
@@ -105,7 +104,13 @@
       });
       nav.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
       window.addEventListener('resize', () => { if (window.innerWidth > 920) close(); });
-      document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && btn.getAttribute('aria-expanded') === 'true') {
+          close();
+          btn.focus();
+        }
+      });
+      document.documentElement.classList.add('js');
     })();
   </script>
 </body>

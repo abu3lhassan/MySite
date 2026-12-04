@@ -547,10 +547,13 @@ function applyPageLang(){
   document.documentElement.dir = pageLang === 'ar' ? 'rtl' : 'ltr';
   document.body.classList.toggle('rtl', pageLang === 'ar');
   document.querySelectorAll('[data-i18n]').forEach(el => el.textContent = pt(el.dataset.i18n));
-  const btn = document.getElementById('langToggle'); if(btn) btn.textContent = pageLang === 'ar' ? 'English' : 'عربي';
+  const btn = document.getElementById('langToggle');
+  if (btn) {
+    btn.textContent = pageLang === 'ar' ? 'English' : 'عربي';
+    btn.lang = pageLang === 'ar' ? 'en' : 'ar';
+  }
   document.querySelectorAll('[data-i18n-aria-label]').forEach(el => el.setAttribute('aria-label', pt(el.dataset.i18nAriaLabel)));
   document.querySelectorAll('[data-i18n-alt]').forEach(el => el.setAttribute('alt', pt(el.dataset.i18nAlt)));
-  document.documentElement.classList.remove('i18n-pending');
   const titleEl = document.querySelector('title[data-i18n-title]'); if (titleEl) document.title = pt(titleEl.dataset.i18nTitle);
   const menu = document.getElementById('mobileNavToggle');
   if (menu) { const open = menu.getAttribute('aria-expanded') === 'true'; menu.setAttribute('aria-label', document.documentElement.lang === 'ar' ? (open ? 'إغلاق قائمة التنقل' : 'فتح قائمة التنقل') : (open ? 'Close navigation' : 'Open navigation')); }
@@ -559,15 +562,27 @@ function initPageReveal(){
   if (!("IntersectionObserver" in window)) { document.querySelectorAll(".reveal").forEach(el => el.classList.add("show")); return; }
   const io = new IntersectionObserver(entries => entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('show'); }), {threshold:.12});
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-  document.documentElement.classList.add('reveal-ready');
+  document.documentElement.classList.add('js-reveal');
 }
 window.addEventListener('mousemove', e => { const glow = document.getElementById('cursorGlow'); if(glow){ glow.style.left=e.clientX+'px'; glow.style.top=e.clientY+'px'; }});
 document.addEventListener('click', event => {
   const anchor = event.target.closest('a[href^="#"]'); if(!anchor) return;
   const href = anchor.getAttribute('href');
-  if(href === '#top'){ event.preventDefault(); window.scrollTo({top:0,left:0,behavior:'smooth'}); return; }
-  const target = document.querySelector(href); if(target){ event.preventDefault(); target.scrollIntoView({behavior:'smooth', block:'start'}); target.focus({preventScroll:true}); }
+  const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+  if (href === '#top') {
+    event.preventDefault();
+    document.getElementById('top').focus({preventScroll:true});
+    window.scrollTo({top:0, left:0, behavior});
+    return;
+  }
+  const target = document.querySelector(href);
+  if (target) {
+    event.preventDefault();
+    target.scrollIntoView({behavior, block:'start'});
+    target.focus({preventScroll:true});
+  }
 });
 document.getElementById('langToggle')?.addEventListener('click', () => { pageLang = pageLang === 'ar' ? 'en' : 'ar'; savePageLang(pageLang); applyPageLang(); initPageReveal(); });
 document.getElementById('year') && (document.getElementById('year').textContent = new Date().getFullYear());
 applyPageLang(); initPageReveal();
+document.documentElement.classList.add('language-ready');

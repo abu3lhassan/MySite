@@ -3,7 +3,7 @@ function saveLanguage(lang){ try { localStorage.setItem("portfolio_lang", lang);
 function esc(value){ return String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
 function safeHref(value){ try { const u = new URL(String(value), location.href); return ["https:","http:","mailto:","tel:"].includes(u.protocol) ? esc(u.href) : "#"; } catch { return "#"; } }
 let currentLang = getSavedLanguage();
-const runtimeProfile = PROFILE;
+const runtimeProfile = typeof PROFILE === "undefined" ? null : PROFILE;
 
 const i18n = {
   "en": {
@@ -145,7 +145,9 @@ function render(){
   document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
   document.body.classList.toggle("rtl", currentLang === "ar");
   document.querySelectorAll("[data-i18n]").forEach(el => el.textContent = t(el.dataset.i18n));
-  document.getElementById("langToggle").textContent = currentLang === "ar" ? "English" : "عربي";
+  const languageToggle = document.getElementById("langToggle");
+  languageToggle.textContent = currentLang === "ar" ? "English" : "عربي";
+  languageToggle.lang = currentLang === "ar" ? "en" : "ar";
   document.querySelectorAll('[data-i18n-aria-label]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nAriaLabel)));
   const menu = document.getElementById('mobileNavToggle');
   if (menu) { const open = menu.getAttribute('aria-expanded') === 'true'; menu.setAttribute('aria-label', document.documentElement.lang === 'ar' ? (open ? 'إغلاق قائمة التنقل' : 'فتح قائمة التنقل') : (open ? 'Close navigation' : 'Open navigation')); }
@@ -164,7 +166,6 @@ function render(){
   }
   document.getElementById("availability").textContent = text(runtimeProfile.availability, runtimeProfile.availabilityAr);
   document.title = t("home_doc_title");
-  document.documentElement.classList.remove("i18n-pending");
   renderSocial(); renderMetrics(); renderStrengths(); renderProjects(); renderTimeline(); renderContacts();
 }
 
@@ -199,20 +200,17 @@ function initReveal(){
   if (!("IntersectionObserver" in window)) { document.querySelectorAll(".reveal").forEach(el => el.classList.add("show")); return; }
   const io = new IntersectionObserver(entries => entries.forEach(e => { if(e.isIntersecting) e.target.classList.add("show"); }), {threshold:.12});
   document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-  document.documentElement.classList.add('reveal-ready');
+  document.documentElement.classList.add('js-reveal');
 }
 
 window.addEventListener("mousemove", e => {
   const glow = document.getElementById("cursorGlow");
   glow.style.left = e.clientX + "px"; glow.style.top = e.clientY + "px";
 });
-document.getElementById("langToggle").addEventListener("click", () => { currentLang = currentLang === "ar" ? "en" : "ar"; saveLanguage(currentLang); render(); initReveal(); });
 document.getElementById("year").textContent = new Date().getFullYear();
 
-function scrollToTop(){
-  window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
-  document.documentElement.scrollTo?.({ top: 0, left: 0, behavior: "smooth" });
-  document.body.scrollTo?.({ top: 0, left: 0, behavior: "smooth" });
+function scrollBehavior(){
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth";
 }
 
 document.addEventListener("click", event => {
@@ -221,14 +219,25 @@ document.addEventListener("click", event => {
   const href = anchor.getAttribute("href");
   if (href === "#top") {
     event.preventDefault();
-    scrollToTop();
+    document.getElementById("top").focus({ preventScroll: true });
+    window.scrollTo({ top: 0, left: 0, behavior: scrollBehavior() });
     return;
   }
   const target = document.querySelector(href);
   if (!target) return;
   event.preventDefault();
-  target.scrollIntoView({ behavior: "smooth", block: "start" });
+  target.scrollIntoView({ behavior: scrollBehavior(), block: "start" });
   target.focus({ preventScroll: true });
 });
 
-render(); initReveal();
+if (runtimeProfile) {
+  render();
+  initReveal();
+  document.getElementById("langToggle").addEventListener("click", () => {
+    currentLang = currentLang === "ar" ? "en" : "ar";
+    saveLanguage(currentLang);
+    render();
+    initReveal();
+  });
+  document.documentElement.classList.add("language-ready");
+}
