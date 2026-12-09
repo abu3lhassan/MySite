@@ -64,3 +64,6 @@
 !/assets/queue-waiting-display.webp
 !/assets/fcc-forecast.webp
 !/assets/fcc-inventory-risk.webp
+
+# Home hero line figure (Hairline engine, bundled; no third-party requests).
+!/assets/hero-rack.js

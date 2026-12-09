@@ -100,13 +100,13 @@ const PROFILE = {
         "إدارة الموردين",
         "الأتمتة"
       ],
-      "status": "Ongoing · phased",
-      "statusAr": "مستمر · على مراحل"
+      "status": "Ongoing, phased",
+      "statusAr": "مستمر، على مراحل"
     },
     {
       "name": "Enterprise Business Applications",
-      "tag": "Enterprise systems · ERP",
-      "tagAr": "أنظمة مؤسسية · ERP",
+      "tag": "Enterprise systems (ERP)",
+      "tagAr": "أنظمة مؤسسية (ERP)",
       "summary": "Led two ERP transitions to Microsoft Dynamics 365 Business Central (25 users, four functions) and continue to administer and improve it with related enterprise applications.",
       "summaryAr": "قيادة انتقالين في نظام تخطيط الموارد إلى Microsoft Dynamics 365 Business Central (25 مستخدمًا، أربع وظائف)، ومواصلة إدارته وتحسينه مع التطبيقات المؤسسية المرتبطة به.",
       "impact": "My role: vendor selection, budget, data migration oversight, UAT, and go-live; then administration, permissions, support, and improvements.",
@@ -129,8 +129,8 @@ const PROFILE = {
     },
     {
       "name": "Organizational Governance Initiatives",
-      "tag": "Governance · Organizational design",
-      "tagAr": "حوكمة · تصميم تنظيمي",
+      "tag": "Governance and organizational design",
+      "tagAr": "الحوكمة والتصميم التنظيمي",
       "summary": "Led and coordinated the development of governance frameworks, responsibility structures, and delegation of authority. Policies and roles are implemented; RACI, DOA, and KPI reporting are approved.",
       "summaryAr": "قيادة وتنسيق إعداد أطر الحوكمة وهياكل المسؤوليات وتفويض الصلاحيات. طُبّقت السياسات والأدوار، واعتُمدت مصفوفة RACI وتفويض الصلاحيات وتقارير مؤشرات الأداء.",
       "impact": "My role: structured information design, governance documentation, and stakeholder coordination.",
@@ -150,8 +150,8 @@ const PROFILE = {
         "RACI",
         "إدارة التغيير"
       ],
-      "status": "Policies implemented · RACI and DOA approved",
-      "statusAr": "السياسات مطبّقة · RACI وتفويض الصلاحيات معتمدة"
+      "status": "Policies implemented; RACI and DOA approved",
+      "statusAr": "السياسات مطبّقة؛ RACI وتفويض الصلاحيات معتمدة"
     },
     {
       "name": "Digital Workflow Solutions",
@@ -179,8 +179,8 @@ const PROFILE = {
     },
     {
       "name": "ShareAdd",
-      "tag": "Independent Product · Personal",
-      "tagAr": "منتج مستقل · شخصي",
+      "tag": "Independent product, Personal",
+      "tagAr": "منتج مستقل، شخصي",
       "summary": "An independent Android application for organizing and sharing places, addresses, and events, developed with Kotlin and Jetpack Compose.",
       "summaryAr": "تطبيق أندرويد مستقل لتنظيم الأماكن والعناوين والمناسبات ومشاركتها، طُوّر باستخدام Kotlin وJetpack Compose.",
       "impact": "My contribution: product design, development, bilingual interface review, testing, and iterative refinement.",
@@ -201,8 +201,8 @@ const PROFILE = {
     },
     {
       "name": "Ali OS",
-      "tag": "Independent Product · Personal",
-      "tagAr": "منتج مستقل · شخصي",
+      "tag": "Independent product, Personal",
+      "tagAr": "منتج مستقل، شخصي",
       "summary": "An independent personal operations and information management platform for structured records, planning, workflows, and reporting.",
       "summaryAr": "منصة مستقلة لإدارة العمليات والمعلومات الشخصية، تشمل السجلات المنظمة والتخطيط وسير العمل والتقارير.",
       "impact": "My contribution: product ownership, requirements, information and workflow design, implementation direction, and iterative improvement.",
@@ -224,20 +224,20 @@ const PROFILE = {
   ],
   "timeline": [
     {
-      "year": "2021 — Present",
+      "year": "2021 to present",
       "title": "IT Leadership & Management",
       "titleAr": "قيادة وإدارة تقنية المعلومات",
       "text": "Established the IT department in 2021 and have led it since: first as System and Network Engineer, and as IT Manager | Head of Technology since January 2022, leading three teams and the IT budgets.",
       "textAr": "أسست إدارة تقنية المعلومات في 2021، وما زلت أقودها منذ ذلك الحين: بدايةً بمسمى مهندس أنظمة وشبكات، ثم مدير تقنية المعلومات | رئيس التقنية منذ يناير 2022، أقود ثلاثة فرق وميزانيات تقنية المعلومات.",
-      "yearAr": "2021 — حتى الآن"
+      "yearAr": "2021 حتى الآن"
     },
     {
-      "year": "2017 — 2021",
+      "year": "2017 to 2021",
       "title": "Infrastructure & Operations Foundation",
       "titleAr": "أساس في البنية التحتية والتشغيل",
       "text": "Progressed through support, mobility, systems, and infrastructure roles across holding, manufacturing, and services organizations.",
       "textAr": "تدرجت في الدعم والأجهزة المتنقلة والأنظمة والبنية التحتية عبر بيئات الشركات القابضة والتصنيع والخدمات.",
-      "yearAr": "2017 — 2021"
+      "yearAr": "2017 إلى 2021"
     }
   ]
 };
